@@ -1,0 +1,13 @@
+{
+	"name":"au_mic",
+	"lsRawBestPeriod":4.835589941972921,
+	"literatureRotationP":4.863,
+	"literaturePlanetP":8.463,
+	"blsCleanedBestPeriod":9.588000000000001,
+	"blsCleanedDepthPpm":4.448551836372035e3,
+	"blsCleanedDurationH":1.0,
+	"flareMaskedCadences":75,
+	"oddDepthPpm":7.9911170386958165e3,
+	"evenDepthPpm":6.406486459296091e2,
+	"deltaOEppm":7.350468392766207e3
+}

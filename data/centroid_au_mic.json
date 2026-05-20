@@ -1,0 +1,11 @@
+{
+	"name":"au_mic",
+	"period":9.588000000000001,
+	"t0":3.19,
+	"centroidColShiftPx":-9.825086734237262e-3,
+	"centroidRowShiftPx":2.2657288403766185e-2,
+	"sigmaColPx":3.0775826561612526e-2,
+	"sigmaRowPx":6.014736273811761e-2,
+	"snrCol":0.31924688406232254,
+	"snrRow":0.3766962901169301
+}
